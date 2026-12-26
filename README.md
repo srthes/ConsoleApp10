@@ -15,7 +15,7 @@
 ## Пример работы
 *(Размер массива по умолчанию — 10, числа генерируются случайно от 0 до 100)*
 ## Схема сортировки Пузырьком
-[https://github.com/srthes/ConsoleApp10/blob/main/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%91%D0%BA.jpg](Пузырёк.jpg)
+[https://github.com/srthes/ConsoleApp10/blob/main/%D0%9F%D1%83%D0%B7%D1%8B%D1%80%D1%91%D0%BA.drawio.png](Пузырёк.jpg)
 
 **Вывод в консоль:**
 ```text
